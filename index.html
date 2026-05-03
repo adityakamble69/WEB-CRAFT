@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WebCraft — Front-End Dev Learning Hub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Space+Mono:wght@400;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<nav>
+  <div class="nav-logo">Web<span>Craft</span></div>
+  <ul class="nav-links">
+    <li><a href="#concepts">Concepts</a></li>
+    <li><a href="#demo">Code</a></li>
+    <li><a href="#lab">Lab</a></li>
+    <li><a href="#quiz">Quiz</a></li>
+    <li><a href="#roadmap">Roadmap</a></li>
+  </ul>
+  <a href="#lab" class="nav-cta">Start Building</a>
+</nav>
+
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-blob"></div>
+  <div class="hero-badge">Front-End Web Development</div>
+  <h1>Master the <em>language</em> of the web.</h1>
+  <p class="hero-sub">Explore HTML structure, CSS styling, and JavaScript interactivity — the three pillars of every website on the internet.</p>
+  <div class="hero-actions">
+    <a href="#concepts" class="btn-primary">Explore Concepts</a>
+    <a href="#lab" class="btn-outline">Open the Lab →</a>
+  </div>
+  <div class="hero-stats">
+    <div class="stat-item"><div class="stat-num">3</div><div class="stat-label">Core Technologies</div></div>
+    <div class="stat-item"><div class="stat-num">12+</div><div class="stat-label">Key Concepts</div></div>
+    <div class="stat-item"><div class="stat-num">5</div><div class="stat-label">Quiz Questions</div></div>
+    <div class="stat-item"><div class="stat-num">∞</div><div class="stat-label">Possibilities</div></div>
+  </div>
+</section>
+
+<section id="concepts">
+  <div class="concepts-header reveal">
+    <div>
+      <div class="section-tag">// Core Concepts</div>
+      <h2>The three pillars<br/>of the frontend.</h2>
+      <p class="section-lead">Every website is built on HTML, CSS, and JavaScript. Learn what each one does.</p>
+    </div>
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="html">HTML</button>
+      <button class="tab-btn" data-tab="css">CSS</button>
+      <button class="tab-btn" data-tab="js">JavaScript</button>
+    </div>
+  </div>
+  <div class="concept-panels">
+    <div class="concept-panel active" id="panel-html">
+      <div class="concept-card html"><span class="concept-number">01</span><h3>Document Structure</h3><p>HTML defines the skeleton of a webpage using nested elements like <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, and <code>&lt;body&gt;</code>. Every page starts here.</p></div>
+      <div class="concept-card html"><span class="concept-number">02</span><h3>Semantic Elements</h3><p>Tags like <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, and <code>&lt;footer&gt;</code> give meaning to your markup and aid accessibility.</p></div>
+      <div class="concept-card html"><span class="concept-number">03</span><h3>Forms &amp; Inputs</h3><p>HTML forms collect user data. Use <code>&lt;input&gt;</code>, <code>&lt;textarea&gt;</code>, <code>&lt;select&gt;</code>, and <code>&lt;button&gt;</code> elements with proper labels.</p></div>
+      <div class="concept-card html"><span class="concept-number">04</span><h3>Links &amp; Media</h3><p>Anchor tags <code>&lt;a href&gt;</code> navigate between pages. Embed images with <code>&lt;img&gt;</code>, video with <code>&lt;video&gt;</code>, and audio with <code>&lt;audio&gt;</code>.</p></div>
+    </div>
+    <div class="concept-panel" id="panel-css">
+      <div class="concept-card css"><span class="concept-number">01</span><h3>Selectors &amp; Specificity</h3><p>Target elements with tag, class (<code>.class</code>), ID (<code>#id</code>), attribute, and pseudo-class selectors. Specificity determines which rules win.</p></div>
+      <div class="concept-card css"><span class="concept-number">02</span><h3>Box Model</h3><p>Every element is a box with content, padding, border, and margin. Understanding this model is fundamental to controlling layout and spacing.</p></div>
+      <div class="concept-card css"><span class="concept-number">03</span><h3>Flexbox &amp; Grid</h3><p>Flexbox arranges items in a single axis. CSS Grid handles two-dimensional layouts. Together, they solve virtually every layout challenge.</p></div>
+      <div class="concept-card css"><span class="concept-number">04</span><h3>Animations &amp; Transitions</h3><p>Use <code>transition</code> for smooth property changes on state, and <code>@keyframes</code> with <code>animation</code> for complex, multi-step visual sequences.</p></div>
+    </div>
+    <div class="concept-panel" id="panel-js">
+      <div class="concept-card js"><span class="concept-number">01</span><h3>DOM Manipulation</h3><p>The Document Object Model (DOM) is a tree of HTML elements. JavaScript lets you select, create, modify, and delete nodes dynamically.</p></div>
+      <div class="concept-card js"><span class="concept-number">02</span><h3>Events &amp; Listeners</h3><p>Respond to user actions (clicks, key presses, form submissions) with <code>addEventListener</code>. Events are the heartbeat of interactive apps.</p></div>
+      <div class="concept-card js"><span class="concept-number">03</span><h3>Functions &amp; Scope</h3><p>Functions encapsulate reusable logic. Variables have block (<code>let</code>/<code>const</code>) or function (<code>var</code>) scope. Closures capture outer variables.</p></div>
+      <div class="concept-card js"><span class="concept-number">04</span><h3>Fetch &amp; Async/Await</h3><p>Fetch data from APIs asynchronously. Use <code>async/await</code> for readable promise-based code and error handling with <code>try/catch</code>.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="demo">
+  <div class="reveal">
+    <div class="section-tag">// Live Code</div>
+    <h2>See code come<br/>to life.</h2>
+    <p class="section-lead">Browse real HTML, CSS, and JS examples that power the preview on the right.</p>
+  </div>
+  <div class="demo-wrapper reveal">
+    <div class="code-editor">
+      <div class="editor-titlebar">
+        <div class="dot r"></div><div class="dot y"></div><div class="dot g"></div>
+        <div class="editor-tabs">
+          <div class="editor-tab active-tab" data-code="html">index.html</div>
+          <div class="editor-tab" data-code="css">style.css</div>
+          <div class="editor-tab" data-code="js">app.js</div>
+        </div>
+      </div>
+      <div class="code-area">
+        <pre class="code-pane visible" id="code-html"><span class="com">&lt;!-- HTML Structure --&gt;</span>
+<span class="tag">&lt;div</span> <span class="atr">class</span>=<span class="val">"card"</span><span class="tag">&gt;</span>
+  <span class="tag">&lt;h2</span> <span class="atr">class</span>=<span class="val">"title"</span><span class="tag">&gt;</span>Hello, Web! 👋<span class="tag">&lt;/h2&gt;</span>
+  <span class="tag">&lt;p</span> <span class="atr">class</span>=<span class="val">"counter"</span><span class="tag">&gt;</span>0<span class="tag">&lt;/p&gt;</span>
+  <span class="tag">&lt;button</span> <span class="atr">onclick</span>=<span class="val">"increment()"</span><span class="tag">&gt;</span>
+    Click Me
+  <span class="tag">&lt;/button&gt;</span>
+<span class="tag">&lt;/div&gt;</span></pre>
+        <pre class="code-pane" id="code-css"><span class="com">/* CSS Styling */</span>
+<span class="sel">.card</span> {
+  <span class="prop">background</span>: <span class="fn">linear-gradient</span>(
+    135deg, <span class="num">#1a1a2e</span>, <span class="num">#16213e</span>
+  );
+  <span class="prop">border-radius</span>: <span class="num">10px</span>;
+  <span class="prop">padding</span>: <span class="num">1.5rem</span>;
+  <span class="prop">text-align</span>: center;
+}
+<span class="sel">button:hover</span> {
+  <span class="prop">transform</span>: <span class="fn">scale</span>(<span class="num">1.05</span>);
+}</pre>
+        <pre class="code-pane" id="code-js"><span class="com">// JavaScript Interactivity</span>
+<span class="kw">let</span> count = <span class="num">0</span>;
+
+<span class="kw">function</span> <span class="fn">increment</span>() {
+  count++;
+  document
+    .<span class="fn">querySelector</span>(<span class="str">'.counter'</span>)
+    .textContent = count;
+}</pre>
+      </div>
+    </div>
+    <div class="preview-pane">
+      <div class="preview-header"><div class="preview-dot"></div> Live Preview — index.html</div>
+      <div id="live-preview">
+        <div class="lp-card">
+          <div class="lp-title">Hello, Web! 👋</div>
+          <div class="lp-text">This card is built with HTML, styled with CSS, and made interactive with JavaScript.</div>
+          <div class="lp-counter" id="lp-counter">0</div>
+          <button class="lp-btn" id="lp-btn">Click Me</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="lab">
+  <div class="reveal">
+    <div class="section-tag">// Interactive Lab</div>
+    <h2>Experiment &amp;<br/>explore live.</h2>
+    <p class="section-lead">Hands-on widgets to understand colors, layout, and events in real time.</p>
+  </div>
+  <div class="lab-grid reveal">
+    <div class="lab-card">
+      <span class="lab-icon">🎨</span>
+      <h3>RGB Color Mixer</h3>
+      <p>Drag the sliders to mix red, green, and blue channels and build any color.</p>
+      <div class="lab-demo-area">
+        <div class="color-sliders">
+          <label>Red <span id="rv">128</span></label>
+          <input type="range" min="0" max="255" value="128" id="r-slider">
+          <label>Green <span id="gv">80</span></label>
+          <input type="range" min="0" max="255" value="80"  id="g-slider">
+          <label>Blue <span id="bv">250</span></label>
+          <input type="range" min="0" max="255" value="250" id="b-slider">
+        </div>
+        <div class="color-preview" id="color-preview"></div>
+        <div id="color-hex" class="color-hex-display">#8050FA</div>
+      </div>
+    </div>
+    <div class="lab-card">
+      <span class="lab-icon">📐</span>
+      <h3>Flexbox Builder</h3>
+      <p>Toggle <code>justify-content</code> values and watch the boxes rearrange instantly.</p>
+      <div class="lab-demo-area">
+        <div class="flex-controls">
+          <button class="flex-btn on"  data-jc="flex-start">flex-start</button>
+          <button class="flex-btn"     data-jc="center">center</button>
+          <button class="flex-btn"     data-jc="flex-end">flex-end</button>
+          <button class="flex-btn"     data-jc="space-between">space-between</button>
+          <button class="flex-btn"     data-jc="space-around">space-around</button>
+        </div>
+        <div class="flex-demo" id="flex-demo">
+          <div class="flex-item"></div>
+          <div class="flex-item flex-item--accent"></div>
+          <div class="flex-item flex-item--accent3"></div>
+        </div>
+        <div class="flex-label">
+          justify-content: <span id="jc-val">flex-start</span>
+        </div>
+      </div>
+    </div>
+    <div class="lab-card">
+      <span class="lab-icon">⚡</span>
+      <h3>DOM Event Listener</h3>
+      <p>Interact with the box below. JavaScript listens for your actions and responds in real time.</p>
+      <div class="lab-demo-area">
+        <div class="event-box" id="event-box">
+          👆 Interact here
+        </div>
+        <div class="event-log" id="event-log">// Waiting for event...</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quiz">
+  <div class="reveal" class="quiz-header-center">
+    <div class="section-tag">// Knowledge Check</div>
+    <h2>Test your understanding.</h2>
+    <p class="section-lead quiz-lead">Five questions across HTML, CSS, and JavaScript concepts.</p>
+  </div>
+  <div class="quiz-container reveal">
+    <div class="quiz-progress-bar" id="quiz-bar"></div>
+    <div class="quiz-inner">
+      <div class="quiz-meta">
+        <span id="q-label">Question 1 of 5</span>
+        <span id="q-category">HTML</span>
+      </div>
+      <div class="quiz-question" id="q-text"></div>
+      <div class="quiz-options"  id="q-options"></div>
+      <div class="quiz-feedback" id="q-feedback"></div>
+      <div class="quiz-nav">
+        <div class="quiz-score" id="q-score">Score: 0 / 0</div>
+        <button class="btn-next" id="btn-next" disabled>Next →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="roadmap">
+  <div class="reveal">
+    <div class="section-tag">// Learning Roadmap</div>
+    <h2>Your path to<br/>frontend mastery.</h2>
+    <p class="section-lead">Follow this structured progression from zero to production-ready developer.</p>
+  </div>
+  <div class="roadmap-track">
+    <div class="road-item">
+      <div class="road-node"><div class="road-dot road-dot--html"></div></div>
+      <div class="road-content">
+        <div class="road-phase">Phase 01</div><h3>HTML Foundations</h3>
+        <p>Learn document structure, semantic elements, forms, tables, and accessibility basics.</p>
+        <div class="road-tags"><span class="road-tag">Elements</span><span class="road-tag">Attributes</span><span class="road-tag">Semantics</span><span class="road-tag">Forms</span><span class="road-tag">Accessibility</span></div>
+      </div>
+    </div>
+    <div class="road-item">
+      <div class="road-node"><div class="road-dot road-dot--css"></div></div>
+      <div class="road-content">
+        <div class="road-phase">Phase 02</div><h3>CSS Styling &amp; Layout</h3>
+        <p>Master the box model, selectors, Flexbox, CSS Grid, responsive design, and custom properties.</p>
+        <div class="road-tags"><span class="road-tag">Box Model</span><span class="road-tag">Flexbox</span><span class="road-tag">Grid</span><span class="road-tag">Media Queries</span><span class="road-tag">Variables</span></div>
+      </div>
+    </div>
+    <div class="road-item">
+      <div class="road-node"><div class="road-dot road-dot--js"></div></div>
+      <div class="road-content">
+        <div class="road-phase">Phase 03</div><h3>JavaScript Essentials</h3>
+        <p>Understand variables, data types, functions, loops, arrays, objects, DOM manipulation, and events.</p>
+        <div class="road-tags"><span class="road-tag">Variables</span><span class="road-tag">Functions</span><span class="road-tag">DOM API</span><span class="road-tag">Events</span><span class="road-tag">Arrays</span></div>
+      </div>
+    </div>
+    <div class="road-item">
+      <div class="road-node"><div class="road-dot road-dot--async"></div></div>
+      <div class="road-content">
+        <div class="road-phase">Phase 04</div><h3>Async JS &amp; APIs</h3>
+        <p>Learn Promises, async/await, fetch API, REST principles, JSON, and consuming third-party data.</p>
+        <div class="road-tags"><span class="road-tag">Promises</span><span class="road-tag">Fetch API</span><span class="road-tag">REST</span><span class="road-tag">JSON</span><span class="road-tag">Error Handling</span></div>
+      </div>
+    </div>
+    <div class="road-item">
+      <div class="road-node"><div class="road-dot road-dot--tools"></div></div>
+      <div class="road-content">
+        <div class="road-phase">Phase 05</div><h3>Tools &amp; Frameworks</h3>
+        <p>Explore Git for version control, npm for packages, and React or Vue for dynamic UIs at scale.</p>
+        <div class="road-tags"><span class="road-tag">Git</span><span class="road-tag">npm</span><span class="road-tag">React</span><span class="road-tag">Vite</span><span class="road-tag">Deployment</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">WebCraft</div>
+  <div class="footer-copy">Front-End Web Development · HTML · CSS · JavaScript</div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
